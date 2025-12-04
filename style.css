@@ -1,0 +1,200 @@
+/* Body & Header */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(#fff8e1, #ffe6f2);
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    text-align: center;
+    background: #ff4da6;
+    color: white;
+    padding: 25px 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+header p {
+    margin: 5px 0 0;
+    font-size: 1em;
+}
+
+/* Produk Paddle Pop */
+.produk-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 250px;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.card h2 {
+    margin-top: 15px;
+    color: #ff1598;
+}
+
+.card p {
+    color: #444;
+}
+
+/* Panel Promo & Testimoni */
+.panel {
+    background: #ff4da6;
+    padding: 40px 20px;
+    border-radius: 15px;
+    color: #fff;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.panel h2 {
+    font-size: 1.6em;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #ffd9df;
+}
+
+/* Promo */
+.promo-list {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+    justify-content: center;
+}
+
+.promo {
+    background: #fff;
+    color: #333;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    width: 250px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.8em;
+    margin-top: 10px;
+    color: #fff;
+    font-weight: 600;
+}
+
+.badge.red { background: #ff4d4d; }
+.badge.blue { background: #4da6ff; }
+.badge.green { background: #4dff88; }
+
+/* Testimoni */
+.testimonial {
+    display: flex;
+    gap: 15px;
+    background: #fff;
+    color: #333;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    align-items: flex-start;
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    background: #ff4da6;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    color: #fff;
+    font-size: 1em;
+}
+
+.meta h4 {
+    margin: 0 0 5px;
+}
+
+.meta p {
+    margin: 0 0 8px;
+    font-style: italic;
+}
+
+.stars svg {
+    width: 18px;
+    height: 18px;
+    margin-right: 2px;
+}
+.lokasi {
+    background: #ffe0f7;
+    padding: 40px 20px;
+    text-align: center;
+    border-top: 5px solid #ff66b3;
+}
+
+.lokasi h2 {
+    color: #ff1598;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.lokasi-box {
+    background: white;
+    width: 320px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.lokasi-box h3 {
+    margin: 10px 0;
+    color: #ff4da6;
+}
+
+.lokasi-box p {
+    margin: 5px 0;
+    color: #444;
+}
+
+.btn-maps {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #ff4da6;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.btn-maps:hover {
+    background: #e6007e;
+}
